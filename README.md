@@ -68,7 +68,7 @@ After installation, move into the project directory and start the development se
 ```bash
 npm run start:dev
 ```
-
+>note: nest initializes git by default to remove it by running ```rm -rf your-project-name/.git```
 ## Project Overview
 
 In this tutorial, we will build a **simple blog API** using NestJS.
